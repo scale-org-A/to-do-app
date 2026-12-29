@@ -1,0 +1,6 @@
+auth:
+      postgresPassword: "4l5b9r"
+      database: "todoapp"
+primary:
+  initdb:
+    scriptsConfigMap: postgres-init-sql
